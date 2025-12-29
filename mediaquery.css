@@ -1,0 +1,92 @@
+@media (max-width: 768px) {
+    body {
+        flex-direction: column;
+    }
+
+    .header {
+        margin: 0;
+        text-align: center;
+
+        .navigation {
+            text-align: center;
+            margin: 0;
+
+            .nav-links {
+                text-align: center;
+                display: flex;
+                justify-content: center;
+                ul {
+                    width: fit-content;
+                    margin: 0 auto;
+                    text-align: center;
+                }
+            }
+        }
+
+        .header-text {
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            .main-text {
+                align-self: center;
+                font-size: 32px;
+                margin-bottom: 20px;
+                margin-top: 50px;
+                width: 90%;
+            }
+
+            .sub-text, .sub-text1 {
+                align-self: center;
+                font-size: 24px;
+                width: 90%;
+                margin: 10px;
+            }
+        }
+
+        .navigation {
+            flex-direction: column;
+        }
+
+        .nav-links {
+            ul {
+                flex-direction: column;
+            }
+            
+        }
+    }
+    
+    .contact-form {
+        justify-content: center;
+        display: flex;
+
+        .contact-forms {
+            justify-content: center;
+            display: flex;
+            flex-direction: column;
+            align-self: center;
+
+            .left-form, .right-form {
+                align-self: center;
+                width: 90%;
+            }
+        }
+    }
+
+    .services {
+
+        #services-h1, #services-p {
+            text-align: center;
+        }
+
+        .services-container {
+            flex-direction: column;
+        }
+    }
+ 
+    .rating {
+        flex-direction: column;
+        h1 {text-align: center;}
+    }
+
+}
